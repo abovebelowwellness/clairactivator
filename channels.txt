@@ -1,0 +1,4 @@
+# Add one YouTube channel ID per line (e.g. UCxxxxxxxxxxxxxxxxxxxxxx)
+# Lines starting with # are ignored — remove or replace these examples:
+# UCVHFbw7woebKtKFiGQ07-WA
+# UCBcRF18a7Qf58cCRy5xuWwQ
